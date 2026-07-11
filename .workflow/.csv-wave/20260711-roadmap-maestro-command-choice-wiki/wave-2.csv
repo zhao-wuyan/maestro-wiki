@@ -1,0 +1,2 @@
+id,title,description,analysis_focus,deps,context_from,wave,status,findings,error
+"4","Roadmap Assembly","Synthesize the seed context and Wave 1 findings into .workflow/roadmap.md with Roadmap Decisions, Milestone > Phase hierarchy, goals, dependencies, mapped requirements, success criteria, and a progress table.","","1;2;3","1;2;3","2","pending","",""

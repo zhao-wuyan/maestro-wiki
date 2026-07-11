@@ -1,0 +1,4 @@
+id,title,description,analysis_focus,deps,context_from,wave,status,findings,error
+"1","Scope Analysis","Identify feature inventory, phased scope boundaries, must-have versus deferred capabilities, and roadmap-sized success outcomes from the blueprint and project requirements.","scope","","","1","pending","",""
+"2","Risk Analysis","Identify technical and project risks, unresolved blueprint questions, feasibility concerns, phase-level mitigations, and readiness implications.","risk","","","1","pending","",""
+"3","Dependency Analysis","Validate Epic and requirement dependencies, ordering constraints, critical path, milestone gates, and external dependencies without creating intra-phase tasks.","dependency","","","1","pending","",""

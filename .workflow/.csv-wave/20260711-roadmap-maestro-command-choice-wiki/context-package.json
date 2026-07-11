@@ -1,0 +1,71 @@
+{
+  "$schema": "context-package/1.0",
+  "source": {
+    "type": "roadmap",
+    "artifact_id": "RDM-maestro-command-choice-wiki-2026-07-11",
+    "session_path": ".workflow/.csv-wave/20260711-roadmap-maestro-command-choice-wiki",
+    "generated_at": "2026-07-11T20:00:00+08:00"
+  },
+  "requirements": [
+    {
+      "id": "RDM-REQ-001",
+      "title": "Trusted snapshot and atomic publication",
+      "acceptance": "EPIC-001 gates pass with one authoritative source revision, deterministic semantic hashes, publication evidence, atomic activation, and LKG recovery."
+    },
+    {
+      "id": "RDM-REQ-002",
+      "title": "CLI Variant catalog and Chinese search",
+      "acceptance": "EPIC-002 gates pass for variant eligibility, bilingual search, localization freshness, navigation restoration, performance, and accessibility."
+    },
+    {
+      "id": "RDM-REQ-003",
+      "title": "Deterministic diagnosis and DecisionTrace",
+      "acceptance": "EPIC-003 gates pass for eligibility-first ranking, bounded recommendations, replayable traces, calibrated fallbacks, latency, and no command execution."
+    },
+    {
+      "id": "RDM-REQ-004",
+      "title": "Governed scenarios and knowledge closure",
+      "acceptance": "EPIC-004 gates pass for benchmark governance, 12/6/3 graph bounds, equivalent linear access, deterministic closure, and all M1 NFRs."
+    },
+    {
+      "id": "RDM-REQ-005",
+      "title": "Quarantined community package import",
+      "acceptance": "EPIC-005 gates pass for quarantine validation, stable failures, safe round trips, authority isolation, and no public control-plane dependency."
+    }
+  ],
+  "constraints": [
+    "The product remains independent from maestro-flow/docs-site architecture.",
+    "Clients consume one complete immutable snapshot hash and retain Last Known Good on failure.",
+    "Evidence Status, Authority Tier, and Release Severity remain orthogonal.",
+    "Diagnosis filters CLI Variant eligibility before ranking and never executes commands.",
+    "Phases execute in strict EPIC-001 through EPIC-005 order."
+  ],
+  "domain": {
+    "terminology_ref": ".workflow/blueprint/BLP-maestro-command-choice-wiki-2026-07-11/glossary.json"
+  },
+  "non_goals": [
+    "REQ-013 public accounts, online publishing, moderation, ranking, and public control plane."
+  ],
+  "insights": [
+    "The project revision 125c61e8fbc4415a4d96342b0903d55a3ce8428b and blueprint revision d6bf1bab2b86343a670885e1ec4521645081f37c must be reconciled before Phase 1 acceptance.",
+    "Diagnosis confidence thresholds require prototype and labeled benchmark calibration with NO_MATCH and COMPARE fallbacks.",
+    "Scenario 12/6/3 budgets and graph-linear accessibility equivalence are Phase 4 release gates.",
+    "Community governance ownership, license defaults, and SLA are Phase 5 release gates."
+  ],
+  "open_questions": [
+    "Which source revision is authoritative for the first trusted snapshot?",
+    "What calibrated diagnosis confidence thresholds pass the governed benchmark?",
+    "Do representative scenarios validate the 12-node, 6-depth, 3-fanout limits?",
+    "Who owns community governance and its support SLA?"
+  ],
+  "references": [
+    {
+      "type": "roadmap",
+      "path": ".workflow/roadmap.md"
+    },
+    {
+      "type": "blueprint",
+      "path": ".workflow/blueprint/BLP-maestro-command-choice-wiki-2026-07-11/context-package.json"
+    }
+  ]
+}

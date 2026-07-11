@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": 1783763537362,
+  "generatedAt": 1783771321849,
   "entries": [
     {
       "id": "knowhow-dcs-20260711-community-package-import-policy",
@@ -125,6 +125,27 @@
       "source": {
         "kind": "file",
         "path": "project.md"
+      }
+    },
+    {
+      "id": "roadmap-roadmap",
+      "type": "roadmap",
+      "title": "Maestro Command Choice Wiki Roadmap",
+      "summary": "## Roadmap Decisions",
+      "tags": [],
+      "status": "active",
+      "created": "2026-07-11T11:14:01.723Z",
+      "updated": "2026-07-11T11:58:05.160Z",
+      "scope": null,
+      "category": null,
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "roadmap.md"
       }
     },
     {

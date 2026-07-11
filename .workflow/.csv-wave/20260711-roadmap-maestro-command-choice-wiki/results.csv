@@ -1,0 +1,5 @@
+id,result_status,findings,output_path,error
+"1","completed","M1 owns the complete MVP across EPIC-001 through EPIC-004; M2 owns quarantined community import; REQ-013 remains out of scope.","",""
+"2","completed","Key gates are source revision reconciliation, diagnosis confidence calibration, scenario budget and accessibility validation, and community governance ownership.","",""
+"3","completed","The acyclic critical path is EPIC-001 -> EPIC-002 -> EPIC-003 -> EPIC-004 -> EPIC-005, with all three Active project requirements assigned once.","",""
+"4","completed","Assembled and verified the canonical two-milestone, five-phase roadmap with objective success criteria and 0% initial progress.","C:\ProjectDev\project\myproject\maestro-wiki\.workflow\roadmap.md",""

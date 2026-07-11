@@ -1,0 +1,11 @@
+{"type":"scope_boundary","data":{"feature":"MVP","inclusion":"EPIC-001 through EPIC-004","rationale":"User selected phased scope with a complete MVP first."}}
+{"type":"scope_boundary","data":{"feature":"Community package import","inclusion":"Later milestone","rationale":"EPIC-005 is explicitly non-MVP."}}
+{"type":"scope_boundary","data":{"feature":"Public control plane","inclusion":"Out of scope","rationale":"REQ-013 is a boundary and the user retained that exclusion."}}
+{"type":"dependency_constraint","data":{"from":"EPIC-001","to":"EPIC-002","type":"phase gate","strength":"strict"}}
+{"type":"dependency_constraint","data":{"from":"EPIC-002","to":"EPIC-003","type":"phase gate","strength":"strict"}}
+{"type":"dependency_constraint","data":{"from":"EPIC-003","to":"EPIC-004","type":"phase gate","strength":"strict"}}
+{"type":"dependency_constraint","data":{"from":"EPIC-004","to":"EPIC-005","type":"milestone gate","strength":"strict"}}
+{"type":"risk_factor","data":{"name":"Source revision mismatch","severity":"high","probability":"confirmed","mitigation":"Reconcile project.md revision 125c61e... with blueprint revision d6bf1ba... before the EPIC-001 gate."}}
+{"type":"risk_factor","data":{"name":"Diagnosis confidence calibration","severity":"high","probability":"open","mitigation":"Calibrate with prototypes and independently governed labeled benchmarks; retain NO_MATCH and COMPARE fallbacks."}}
+{"type":"risk_factor","data":{"name":"Scenario budget and accessibility validation","severity":"medium","probability":"open","mitigation":"Validate 12/6/3 budgets and require a linear equivalent view at the EPIC-004 gate."}}
+{"type":"risk_factor","data":{"name":"Community governance ownership","severity":"medium","probability":"open","mitigation":"Keep EPIC-005 in M2 and require ownership, license defaults, SLA, quarantine, and NFR-S gates before release."}}
