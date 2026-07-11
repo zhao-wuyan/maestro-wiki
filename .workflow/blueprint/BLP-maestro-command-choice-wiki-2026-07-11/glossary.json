@@ -1,0 +1,18 @@
+{
+  "$schema": "blueprint-glossary/1.0",
+  "session_id": "BLP-maestro-command-choice-wiki-2026-07-11",
+  "terms": [
+    {"canonical":"Trusted Snapshot","display_zh":"可信快照","definition":"绑定源码修订、解析器、策略和内容哈希并通过发布门禁的不可变数据集合。","aliases":["Snapshot"],"category":"core"},
+    {"canonical":"Command","display_zh":"命令","definition":"跨产品表面保持稳定身份的 Maestro 能力概念，不直接代表任一 CLI 上可执行。","aliases":["Command Entity"],"category":"core"},
+    {"canonical":"CLI Variant","display_zh":"CLI 变体","definition":"命令在特定 CLI 上的调用方式、参数、资格、行为和证据记录。","aliases":["Variant"],"category":"technical"},
+    {"canonical":"DecisionTrace","display_zh":"决策轨迹","definition":"记录诊断输入、候选过滤、评分信号、排除理由、策略版本和快照哈希的版本化解释对象。","aliases":["Decision Trace"],"category":"core"},
+    {"canonical":"ScenarioGraph","display_zh":"场景图","definition":"围绕一个目标构建、具有入口、有限分支、循环上限和终态的只读决策图。","aliases":["Scenario Graph"],"category":"core"},
+    {"canonical":"Evidence Status","display_zh":"证据状态","definition":"字段证据被验证、冲突、陈旧、缺失或社区未验证的状态。","aliases":["evidence_status"],"category":"technical"},
+    {"canonical":"Authority Tier","display_zh":"权威层级","definition":"内容来源属于内置、维护者审核或社区等权威类别的独立维度。","aliases":["authority_tier"],"category":"technical"},
+    {"canonical":"Release Severity","display_zh":"发布严重度","definition":"问题对快照发布造成阻塞、警告或提示影响的独立维度。","aliases":["release_severity"],"category":"technical"},
+    {"canonical":"Publication Gate","display_zh":"发布门禁","definition":"阻止缺失关键字段、未解决冲突、无效图或不完整分片进入激活快照的验证集合。","aliases":["Release Gate"],"category":"technical"},
+    {"canonical":"Conditional Knowledge Closure","display_zh":"条件知识闭环","definition":"仅在终态信号满足时，在 spec-add、manage-learn、manage-harvest 或不推荐之间做出的可跳过建议。","aliases":["Knowledge Closure"],"category":"business"},
+    {"canonical":"Community Scenario Package","display_zh":"社区场景包","definition":"带版本、兼容范围、谱系、许可、资源限制和验证状态的可移植场景数据包。","aliases":["Scenario Package"],"category":"business"},
+    {"canonical":"Last Known Good","display_zh":"最后已知良好版本","definition":"新快照激活失败时继续提供服务的最近完整验证快照。","aliases":["LKG"],"category":"technical"}
+  ]
+}

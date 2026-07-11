@@ -1,0 +1,177 @@
+{
+  "$schema": "blueprint-config/1.0",
+  "session_id": "BLP-maestro-command-choice-wiki-2026-07-11",
+  "seed_input": "brainstorm:brainstorm-maestro-command-choice-wiki",
+  "input_type": "context-package",
+  "source_context_package": ".workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/context-package.json",
+  "exploration_revision": "d6bf1bab2b86343a670885e1ec4521645081f37c",
+  "timestamp": "2026-07-11T18:00:00+08:00",
+  "mode": "interactive",
+  "complexity": "complex",
+  "scope": "full-product",
+  "depth": "comprehensive",
+  "focus_areas": [
+    "trusted-data-loop",
+    "diagnosis-and-decision-trace",
+    "cli-variant-compatibility",
+    "chinese-first-localization",
+    "community-governance"
+  ],
+  "spec_type": "platform",
+  "explore_codebase": true,
+  "mvp_scope": "must-plus-key-should",
+  "adr_disposition": "accept-all",
+  "epic_disposition": "accept-proposed-five",
+  "iteration_count": 0,
+  "iteration_history": [],
+  "seed_analysis": {
+    "status": "complete-with-partial-cli-analysis",
+    "problem_statement": "Maestro Flow users need a trustworthy, Chinese-first way to choose the correct initial command and understand bounded continuation paths without losing source provenance or CLI compatibility context.",
+    "target_users": [
+      "Maestro Flow newcomers choosing an initial command",
+      "Experienced users looking up commands and CLI variants",
+      "Maintainers curating source evidence and scenario packages"
+    ],
+    "domain": "Maestro Flow command-choice knowledge and decision support",
+    "constraints": [
+      "Independent product; maestro-flow/docs-site is reference evidence only",
+      "Immutable snapshot build with atomic promotion and last-known-good fallback",
+      "Evidence status, authority tier, and release severity remain orthogonal",
+      "All actionable references resolve through shared CLI Variant eligibility"
+    ],
+    "dimensions": [
+      "source ingestion and trust",
+      "command catalog and CLI compatibility",
+      "initial diagnosis and DecisionTrace",
+      "bounded scenario navigation",
+      "localization and community governance"
+    ]
+  },
+  "has_codebase": true,
+  "upstream": {
+    "id": "brainstorm-maestro-command-choice-wiki",
+    "source_revision": "125c61e8fbc4415a4d96342b0903d55a3ce8428b",
+    "revision_status": "stale-against-exploration-revision",
+    "revision_delta": "125c61e8fbc4415a4d96342b0903d55a3ce8428b..d6bf1bab2b86343a670885e1ec4521645081f37c",
+    "feature_count": 8,
+    "locked_constraint_count": 4,
+    "confidence": 0.96
+  },
+  "warnings": [
+    {
+      "code": "W-CONFIG-TEMPLATE-MISSING",
+      "message": "~/.maestro/templates/blueprint-config.json was unavailable; initialized from the schema embedded in blueprint.md."
+    }
+  ],
+  "interview_decisions": [
+    {
+      "decision": "scope",
+      "value": "full-product",
+      "label": "完整产品",
+      "source": "user",
+      "settled_at": "2026-07-11T18:00:00+08:00"
+    },
+    {
+      "decision": "spec_type",
+      "value": "platform",
+      "label": "平台",
+      "source": "user",
+      "settled_at": "2026-07-11T18:01:00+08:00"
+    },
+    {
+      "decision": "focus_areas",
+      "value": "balanced",
+      "label": "均衡覆盖",
+      "source": "user",
+      "settled_at": "2026-07-11T18:02:00+08:00"
+    },
+    {
+      "decision": "explore_codebase",
+      "value": true,
+      "label": "开展探索",
+      "source": "user",
+      "settled_at": "2026-07-11T18:03:00+08:00"
+    },
+    {
+      "decision": "depth",
+      "value": "comprehensive",
+      "label": "全面",
+      "source": "user",
+      "settled_at": "2026-07-11T18:04:00+08:00"
+    },
+    {
+      "decision": "exploration_prerequisite",
+      "value": "update-maestro-flow-submodule-to-latest",
+      "label": "先将子模块更新到最新再探索",
+      "source": "user",
+      "settled_at": "2026-07-11T18:04:00+08:00"
+    },
+    {
+      "decision": "mvp_scope",
+      "value": "must-plus-key-should",
+      "label": "Must + 关键 Should",
+      "source": "user",
+      "settled_at": "2026-07-11T18:25:00+08:00"
+    },
+    {
+      "decision": "architecture_adrs",
+      "value": "accept-all",
+      "label": "接受全部 ADR",
+      "source": "user",
+      "settled_at": "2026-07-11T19:05:00+08:00"
+    },
+    {
+      "decision": "epic_structure",
+      "value": "accept-proposed-five",
+      "label": "接受 5 个 Epic 结构",
+      "source": "user",
+      "settled_at": "2026-07-11T19:25:00+08:00"
+    }
+  ],
+  "phasesCompleted": [
+    {
+      "phase": 1,
+      "name": "discovery",
+      "output_file": "discovery-context.json",
+      "status": "complete-with-warning",
+      "completed_at": "2026-07-11T18:15:00+08:00"
+    },
+    {
+      "phase": 2,
+      "name": "product-brief",
+      "output_file": "product-brief.md",
+      "status": "complete-with-warning",
+      "completed_at": "2026-07-11T18:22:00+08:00"
+    },
+    {
+      "phase": 3,
+      "name": "requirements",
+      "output_file": "requirements/_index.md",
+      "status": "complete",
+      "completed_at": "2026-07-11T18:45:00+08:00"
+    },
+    {
+      "phase": 4,
+      "name": "architecture",
+      "output_file": "architecture/_index.md",
+      "status": "complete",
+      "completed_at": "2026-07-11T19:10:00+08:00"
+    },
+    {
+      "phase": 5,
+      "name": "epics",
+      "output_file": "epics/_index.md",
+      "status": "complete",
+      "completed_at": "2026-07-11T19:30:00+08:00"
+    },
+    {
+      "phase": 6,
+      "name": "readiness",
+      "output_file": "readiness-report.md",
+      "status": "complete",
+      "score": 94,
+      "gate": "Pass",
+      "completed_at": "2026-07-11T19:50:00+08:00"
+    }
+  ]
+}

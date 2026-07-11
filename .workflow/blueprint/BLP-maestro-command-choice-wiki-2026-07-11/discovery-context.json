@@ -1,0 +1,175 @@
+{
+  "$schema": "blueprint-discovery/1.0",
+  "session_id": "BLP-maestro-command-choice-wiki-2026-07-11",
+  "status": "complete-with-partial-cli-analysis",
+  "exploration_revision": "d6bf1bab2b86343a670885e1ec4521645081f37c",
+  "upstream_revision": "125c61e8fbc4415a4d96342b0903d55a3ce8428b",
+  "revision_delta": {
+    "files_changed": 350,
+    "insertions": 24617,
+    "deletions": 4304,
+    "assessment": "material",
+    "impact": "The blueprint must regenerate command, workflow, search, and knowledge metadata from the current pinned revision instead of trusting the upstream inventory snapshot."
+  },
+  "seed_analysis": {
+    "problem_statement": "Maestro Flow users need a trustworthy, Chinese-first decision-support product that selects a defensible initial command, explains alternatives and exclusions, and exposes a finite continuation path while preserving source revision, CLI compatibility, and evidence freshness.",
+    "target_users": [
+      {
+        "segment": "newcomers",
+        "need": "progressive diagnosis that avoids requiring prior Maestro vocabulary"
+      },
+      {
+        "segment": "frequent users",
+        "need": "fast command search, comparison, CLI-specific detail, and direct scenario access"
+      },
+      {
+        "segment": "maintainers and curators",
+        "need": "reproducible source ingestion, trust governance, localization freshness, and community package validation"
+      }
+    ],
+    "domain": "Maestro Flow command-choice knowledge, evidence governance, and bounded workflow decision support",
+    "complexity": "complex",
+    "dimensions": [
+      "source ingestion, immutable snapshots, and trust state",
+      "command catalog, workflow metadata, and CLI Variant eligibility",
+      "initial diagnosis, DecisionTrace, and benchmark governance",
+      "bounded scenario graphs, conditional closure, and accessible navigation",
+      "Chinese-first localization and governed community scenario packages"
+    ]
+  },
+  "feature_decomposition": [
+    {"id":"F-001","name":"Source Registry & Snapshot Builder","status":"confirmed"},
+    {"id":"F-002","name":"Command Catalog & CLI Variants","status":"confirmed-with-revision-refresh"},
+    {"id":"F-003","name":"Initial Command Diagnosis","status":"confirmed"},
+    {"id":"F-004","name":"Bounded Scenario Graph Explorer","status":"confirmed"},
+    {"id":"F-005","name":"Provenance, Conflict & Freshness","status":"confirmed-and-strengthened"},
+    {"id":"F-006","name":"Chinese-first Localization Pipeline","status":"confirmed"},
+    {"id":"F-007","name":"Community Scenario Packages","status":"confirmed"},
+    {"id":"F-008","name":"Conditional Knowledge Closure","status":"confirmed"}
+  ],
+  "locked_constraint_verdicts": [
+    {
+      "id": "C-001",
+      "verdict": "retain",
+      "reason": "The independent-product boundary remains explicit in project specs and upstream product research."
+    },
+    {
+      "id": "G-002",
+      "verdict": "retain",
+      "reason": "Current knowledge code separates credibility/conflict/supersession concerns; the product must preserve evidence, authority, and release severity as independent fields."
+    },
+    {
+      "id": "G-004",
+      "verdict": "retain",
+      "reason": "The large source delta and evolving indexes make immutable snapshot activation and last-known-good fallback more important, not less."
+    },
+    {
+      "id": "S-003",
+      "verdict": "retain",
+      "reason": "Current source exposes platform-specific skill mirrors and changing command surfaces; all actionable recommendations still require explicit CLI eligibility."
+    }
+  ],
+  "tech_stack": {
+    "source_product": ["TypeScript", "Node.js >=18", "Commander", "Hono", "React 19", "Vitest"],
+    "knowledge": ["Markdown", "JSON", "SQLite-backed graph layers", "BM25", "optional zvec embeddings"],
+    "target_boundary": "The blueprint specifies an independent product and may reuse data contracts or extraction patterns, but not maestro-flow/docs-site application architecture."
+  },
+  "authoritative_sources": [
+    {
+      "path": "maestro-flow/.codex/skills/*/SKILL.md",
+      "role": "Codex skill identity, arguments, invariants, and workflow references"
+    },
+    {
+      "path": "maestro-flow/workflows/*.md",
+      "role": "Detailed command and workflow execution semantics"
+    },
+    {
+      "path": "maestro-flow/src/cli.ts",
+      "role": "Runtime CLI command registration and aliases"
+    },
+    {
+      "path": "maestro-flow/src/core/component-defs.ts",
+      "role": "Installable component boundaries and workflow distribution"
+    },
+    {
+      "path": "maestro-flow/src/core/skill-converter.ts",
+      "role": "Cross-platform skill transformation and tool mapping"
+    },
+    {
+      "path": "maestro-flow/scripts/build-agents-standard.mjs",
+      "role": "Generated open-standard mirrors; generated outputs are not independent authority"
+    },
+    {
+      "path": "maestro-flow/spec/inventory.json",
+      "role": "Reference inventory only; generated metadata is stale and must be validated against current source"
+    }
+  ],
+  "reusable_patterns": [
+    "YAML frontmatter plus XML-like sections for skill metadata",
+    "context-package/1.0 for upstream/downstream workflow handoff",
+    "platform-specific generated mirrors derived from a canonical source",
+    "conflict and supersession metadata in knowledge records",
+    "BM25 plus optional embedding retrieval with credibility and time-decay adjustment",
+    "hash-based write conflict detection and deterministic source revision pinning",
+    "Vitest fixtures for parser, indexer, conflict, and decay behavior"
+  ],
+  "revision_changes": [
+    "New MOA and expanded API Explore capabilities",
+    "Persistent Explore circuit breaker and fallback behavior",
+    "Knowledge supersession, time decay, conflict-aware ranking, and health operations",
+    "Code embeddings and Wiki search bridges",
+    "Broad command and skill definition repairs across platform mirrors",
+    "Updated documentation and zh-CN localization data"
+  ],
+  "integration_boundaries": [
+    "Read the maestro-flow submodule at an explicitly pinned commit and never mutate it during ingestion.",
+    "Treat docs-site assets and localization as evidence sources only.",
+    "Normalize platform mirrors into one command identity plus explicit CLI Variant records.",
+    "Publish only validated immutable snapshots; clients consume one snapshot hash at a time.",
+    "Keep recommendation logic deterministic and local to the selected snapshot.",
+    "Isolate community authority and lineage from built-in scenario authority."
+  ],
+  "risks": [
+    {
+      "id": "RISK-001",
+      "severity": "high",
+      "description": "The upstream brainstorm package was generated from an older revision and lacks structured requirements and terminology arrays."
+    },
+    {
+      "id": "RISK-002",
+      "severity": "high",
+      "description": "Inventory and generated mirror files can drift from canonical skill and workflow definitions."
+    },
+    {
+      "id": "RISK-003",
+      "severity": "medium",
+      "description": "Maestro Explore endpoints are not configured locally, so remote multi-endpoint exploration was unavailable."
+    },
+    {
+      "id": "RISK-004",
+      "severity": "medium",
+      "description": "Command names may exist across platforms without behavioral parity; shared names must not imply compatibility."
+    }
+  ],
+  "design_context": {
+    "product": ".workflow/impeccable/PRODUCT.md",
+    "design": ".workflow/impeccable/DESIGN.md",
+    "master": ".workflow/impeccable/design-system/maestro-wiki/MASTER.md",
+    "direction": "Flat Functional Decision Console, Chinese-first, WCAG 2.2 AA, graph with linear parity"
+  },
+  "exploration": {
+    "maestro_explore": {
+      "status": "unavailable",
+      "error": "No endpoints configured in ~/.maestro/api.json"
+    },
+    "cli_analysis": {
+      "status": "partial-success",
+      "confidence": "medium",
+      "note": "Claude completed the structured seed analysis. Codex exhausted five reconnect attempts and failed with HTTP 503. Local source evidence and the upstream multi-role brainstorm cover the missing second perspective."
+    },
+    "local_source_evidence": {
+      "status": "complete",
+      "confidence": "high"
+    }
+  }
+}

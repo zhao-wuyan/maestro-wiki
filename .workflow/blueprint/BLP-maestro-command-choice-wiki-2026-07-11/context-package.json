@@ -1,0 +1,29 @@
+{
+  "$schema": "context-package/1.0",
+  "id": "BLP-maestro-command-choice-wiki-2026-07-11",
+  "type": "blueprint",
+  "title": "Maestro Command Choice Wiki Blueprint",
+  "summary": "Chinese-first, evidence-backed, read-only decision platform for Maestro commands and bounded continuation paths.",
+  "source_revision": "d6bf1bab2b86343a670885e1ec4521645081f37c",
+  "constraints": [
+    {"id":"BLP-C-001","status":"locked","content":"The product MUST remain independent from maestro-flow/docs-site architecture.","ref":"architecture/ADR-002-build-time-ingestion.md"},
+    {"id":"BLP-C-002","status":"locked","content":"Clients MUST consume one complete snapshot hash and retain Last Known Good on failure.","ref":"architecture/ADR-001-immutable-snapshot.md"},
+    {"id":"BLP-C-003","status":"locked","content":"Evidence Status, Authority Tier, and Release Severity MUST remain orthogonal.","ref":"requirements/REQ-005-provenance-gate.md"},
+    {"id":"BLP-C-004","status":"locked","content":"Diagnosis MUST filter CLI Variant eligibility before ranking and MUST NOT execute commands.","ref":"architecture/ADR-003-deterministic-diagnosis.md"}
+  ],
+  "requirements": [
+    {"id":"REQ-001..008","priority":"Must","status":"confirmed","ref":"requirements/_index.md"},
+    {"id":"REQ-009..011","priority":"Should","status":"confirmed-mvp","ref":"requirements/_index.md"},
+    {"id":"REQ-012","priority":"Could","status":"non-mvp","ref":"requirements/REQ-012-community-import.md"},
+    {"id":"REQ-013","priority":"Won't","status":"boundary","ref":"requirements/REQ-013-public-control-plane.md"}
+  ],
+  "insights": [
+    {"id":"BLP-I-001","priority":"high","content":"Trustworthy ingestion, atomic promotion, deterministic diagnosis, and LKG form one trusted read loop.","ref":"architecture/_index.md"},
+    {"id":"BLP-I-002","priority":"high","content":"DecisionTrace is the shared explanation and replay contract across diagnosis, comparison, scenarios, and evidence.","ref":"architecture/ADR-003-deterministic-diagnosis.md"},
+    {"id":"BLP-I-003","priority":"medium","content":"Community content may reuse ScenarioGraph types only with isolated namespace, authority, lineage, and quarantine validation.","ref":"architecture/ADR-004-shared-scenario-graph.md"}
+  ],
+  "domain": {"terminology_ref":"glossary.json"},
+  "epics_ref":"epics/_index.md",
+  "readiness":{"score":94,"gate":"Pass","ref":"readiness-report.md"},
+  "open_questions":["Diagnosis confidence thresholds","Community governance ownership and SLA","Final validation of scenario 12/6/3 budgets"]
+}
