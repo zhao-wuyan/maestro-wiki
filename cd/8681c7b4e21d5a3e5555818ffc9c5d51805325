@@ -1,0 +1,48 @@
+.workflow/wiki-index.json
+  s_94af31fb7605f3::t_679d7cceae06be 1-508
+.workflow/specs/.hit-log.jsonl
+  s_1c9617f921186d::t_faed1bc5ded82b 3
+  s_1c9617f921186d::t_55c9c7d1c46dc5 2,4
+.workflow/spec-analytics.jsonl
+  s_1c9617f921186d::t_ee2c4b16b6a08b 108
+  s_1c9617f921186d::t_faed1bc5ded82b 65
+  s_94af31fb7605f3::t_c439a4cea639a7 61-64,66-107,109-114
+.maestroignore
+  s_1c9617f921186d::t_c27cfb6f00012e 1-10
+.workflow/embedding.zvec/idmap.0/CURRENT
+  s_1c9617f921186d::t_d89849f68ece8c 1
+.workflow/embedding.zvec/idmap.0/IDENTITY
+  s_1c9617f921186d::t_2d576c61989df1 1
+.workflow/embedding.zvec/idmap.0/OPTIONS-000007
+  s_1c9617f921186d::t_a743dafc9f5ea7 1-199
+.workflow/embedding.zvec/manifest.0
+  s_1c9617f921186d::t_3fd6f0e0cbcec1 1-6
+.workflow/search-cache.json
+  s_1c9617f921186d::t_d217618405cfea 1
+.workflow/search-daemon.json
+  s_1c9617f921186d::t_880dd7d82eed17 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "cd8681c7b4e21d5a3e5555818ffc9c5d51805325",
+  "prompts": {},
+  "sessions": {
+    "s_1c9617f921186d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f5097-0866-74b2-bcae-e827fd328f1a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "zhao-wuyan <zhao-wuyan@exampl.com>"
+    },
+    "s_94af31fb7605f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f4fda-6b36-7863-b7fa-cb8e67c3ea23",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "zhao-wuyan <zhao-wuyan@exampl.com>"
+    }
+  }
+}
