@@ -1,0 +1,33 @@
+{
+  "version": "3.1",
+  "project_name": "maestro-wiki",
+  "status": "initialized",
+  "current_milestone": null,
+  "current_task_id": null,
+  "milestones": [],
+  "_milestone_schema": "{ id, name, type: 'standard'|'adhoc', status, phases[], phase_slugs{}, roadmap_ref, created_at }",
+  "artifacts": [
+    {
+      "id": "brainstorm-maestro-command-choice-wiki",
+      "type": "brainstorm",
+      "status": "sealed",
+      "path": ".workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki",
+      "context_package": ".workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/context-package.json",
+      "summary": ".workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/context.md",
+      "created_at": "2026-07-11T17:00:00+08:00",
+      "linked_milestone": null
+    }
+  ],
+  "last_updated": "2026-07-11T17:00:00+08:00",
+  "accumulated_context": {
+    "key_decisions": [
+      "Diagnosis-default workspace with peer top-level destinations and direct expert bypass.",
+      "Trusted read loop with immutable snapshots, atomic activation, and last-known-good fallback.",
+      "DecisionTrace and CLI Variant are shared cross-feature contracts."
+    ],
+    "blockers": [],
+    "deferred": []
+  },
+  "transition_history": [],
+  "milestone_history": []
+}

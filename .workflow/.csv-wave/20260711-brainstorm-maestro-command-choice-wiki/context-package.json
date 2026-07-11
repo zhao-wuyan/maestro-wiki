@@ -1,0 +1,40 @@
+{
+  "$schema": "context-package/1.0",
+  "id": "brainstorm-maestro-command-choice-wiki",
+  "type": "brainstorm",
+  "title": "Maestro Command Choice Wiki",
+  "summary": "Chinese-first product tool for evidence-backed initial command diagnosis, bounded continuation graphs, CLI-aware command discovery, and conditional knowledge closure.",
+  "source_revision": "125c61e8fbc4415a4d96342b0903d55a3ce8428b",
+  "constraints": [
+    {"id":"C-001","status":"locked","content":"Diagnosis is the default workspace; Diagnosis, Scenarios, Commands, and Plaza are peer top-level destinations with first-viewport search and scenarios plus direct expert bypass.","ref":"guidance-specification.md#12-cross-role-resolutions"},
+    {"id":"G-002","status":"locked","content":"Evidence status, authority tier, and release severity are orthogonal versioned dimensions.","ref":"guidance-specification.md#12-cross-role-resolutions"},
+    {"id":"G-004","status":"locked","content":"Snapshot activation is atomic, retains the last verified version on failure, and never mixes shards across snapshot hashes.","ref":"guidance-specification.md#12-cross-role-resolutions"},
+    {"id":"S-003","status":"locked","content":"CLI Variant eligibility is the shared executable axis across catalog, diagnosis, scenarios, community packages, and closure.","ref":"guidance-specification.md#12-cross-role-resolutions"}
+  ],
+  "insights": [
+    {"id":"S-001","priority":"high","content":"Treat immutable build, atomic promotion, local deterministic diagnosis, evidence health, and last-known-good fallback as one trusted read loop.","ref":"system-architect/analysis.md#cross-cutting-positions"},
+    {"id":"S-002","priority":"high","content":"Use one versioned DecisionTrace for diagnosis explanation, comparison, graph focus, evidence inspection, state restoration, and test replay.","ref":"data-architect/analysis.md#decisions"},
+    {"id":"G-001","priority":"high","content":"Govern diagnosis benchmarks through named Product/SME owners, dual annotation, adjudication, protected holdout partitions, and confidence calibration.","ref":"product-owner/analysis.md#decisions"},
+    {"id":"G-003","priority":"high","content":"Community package validation requires versioned resource, URL, external-resource, path, graph, and license limits with stable rejection codes.","ref":"system-architect/analysis.md#decisions"},
+    {"id":"S-004","priority":"medium","content":"Validated community scenarios may reuse typed built-in graph interfaces while retaining independent authority, namespace, and lineage.","ref":"system-architect/analysis.md#interfaces"}
+  ],
+  "features": [
+    {"id":"F-001","name":"Source Registry & Snapshot Builder","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-002","name":"Command Catalog & CLI Variants","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-003","name":"Initial Command Diagnosis","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-004","name":"Bounded Scenario Graph Explorer","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-005","name":"Provenance, Conflict & Freshness","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-006","name":"Chinese-first Localization Pipeline","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-007","name":"Community Scenario Packages","ref":"guidance-specification.md#10-feature-decomposition"},
+    {"id":"F-008","name":"Conditional Knowledge Closure","ref":"guidance-specification.md#10-feature-decomposition"}
+  ],
+  "non_goals": [
+    "Do not reuse maestro-flow/docs-site as the application architecture or canonical data source.",
+    "Do not build an unrestricted workflow editor or command execution runtime.",
+    "Do not imply cross-CLI parity from shared command names.",
+    "Do not force spec-add, manage-learn, or manage-harvest at every terminal."
+  ],
+  "open_questions": [],
+  "confidence": {"role_coverage":1.0,"cross_role_consistency":0.95,"feature_completeness":1.0,"spec_quality":0.95,"design_feasibility":0.9,"overall":0.96},
+  "design_refs": ["../../impeccable/PRODUCT.md","../../impeccable/DESIGN.md","../../impeccable/design-system/maestro-wiki/MASTER.md"]
+}

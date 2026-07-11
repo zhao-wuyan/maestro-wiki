@@ -1,0 +1,37 @@
+{
+  "$schema": "session-archive/1.0",
+  "session_id": "brainstorm-maestro-command-choice-wiki",
+  "session_type": "brainstorm",
+  "session_path": ".workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki",
+  "lifecycle": {
+    "status": "sealed",
+    "sealed_at": "2026-07-11T17:00:00+08:00",
+    "archived_at": null,
+    "linked_milestone": null
+  },
+  "content_refs": [
+    {"type":"context-package","path":"context-package.json"},
+    {"type":"guidance","path":"guidance-specification.md"},
+    {"type":"summary","path":"context.md"},
+    {"type":"role-analysis","path":"product-manager/analysis.md"},
+    {"type":"role-analysis","path":"product-owner/analysis.md"},
+    {"type":"role-analysis","path":"subject-matter-expert/analysis.md"},
+    {"type":"role-analysis","path":"data-architect/analysis.md"},
+    {"type":"role-analysis","path":"system-architect/analysis.md"},
+    {"type":"role-analysis","path":"ux-expert/analysis.md"},
+    {"type":"role-analysis","path":"ui-designer/analysis.md"},
+    {"type":"role-analysis","path":"test-strategist/analysis.md"}
+  ],
+  "extraction": {
+    "harvested": true,
+    "harvested_at": "2026-07-11T17:00:00+08:00",
+    "spec_ids": ["S-20260711-p8zo","S-20260711-e1w6","S-20260711-yxnk","S-20260711-vnoa"],
+    "knowhow_ids": ["knowhow-20260711-maestro-wiki-decisiontrace","knowhow-20260711-diagnosis-benchmark-governance","knowhow-20260711-community-package-import-policy","knowhow-20260711-community-typed-graph-reuse"],
+    "domain_ids": [],
+    "supersede_marks": [],
+    "conflict_marks": [],
+    "skipped_count": 0,
+    "warnings": ["W002: installed maestro spec list does not support the documented --json option; dedup was verified with plain spec list and all adds reported duplicate=false."]
+  },
+  "pruned": null
+}

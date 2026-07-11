@@ -1,0 +1,11 @@
+id,wave,role,status,output_file,findings
+1,1,guidance-generator,completed,guidance-specification.md,"8-feature evidence-backed guidance"
+2,2,product-manager,completed,product-manager/analysis.md,"product positioning and priorities"
+3,2,product-owner,completed,product-owner/analysis.md,"MVP acceptance and backlog boundaries"
+4,2,subject-matter-expert,completed,subject-matter-expert/analysis.md,"command differentiation and closure semantics"
+5,2,data-architect,completed,data-architect/analysis.md,"canonical schemas and provenance"
+6,2,system-architect,completed,system-architect/analysis.md,"static-first trusted architecture"
+7,2,ux-expert,completed,ux-expert/analysis.md,"diagnosis and bounded navigation UX"
+8,2,ui-designer,completed,ui-designer/analysis.md,"Flat Functional visual contracts"
+9,2,test-strategist,completed,test-strategist/analysis.md,"release gates and adversarial fixtures"
+10,3,cross-role-reviewer,completed,wave-3-results.csv,"1 conflict; 4 gaps; 4 synergies; all resolved"

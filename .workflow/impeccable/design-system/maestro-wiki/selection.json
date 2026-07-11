@@ -1,0 +1,11 @@
+{
+  "selected_variant": "A",
+  "variant_name": "Flat Functional",
+  "source_variant": ".workflow/impeccable/.explore-20260711/redo-1/variant-A/design-system/maestro-wiki-a2/MASTER.md",
+  "keywords": "Productivity Tool Flat Design Minimalism functional colors command palette workflow app",
+  "mix_config": null,
+  "redo_count": 2,
+  "rejected_variants": ["B", "C"],
+  "normalization": "Removed generated landing-page and decorative-card rules that conflicted with confirmed product constraints.",
+  "selected_at": "2026-07-11T15:30:00+08:00"
+}

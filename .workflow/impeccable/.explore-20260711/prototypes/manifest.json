@@ -1,0 +1,24 @@
+{
+  "generated": "2026-07-11T07:25:49.181Z",
+  "project": "Maestro Wiki",
+  "prototypes": [
+    {
+      "file": "prototype_A.html",
+      "style": "Flat Design",
+      "fonts": "Inter + Inter",
+      "colors": 10
+    },
+    {
+      "file": "prototype_B.html",
+      "style": "Minimalism & Swiss Style",
+      "fonts": "Inter + Inter",
+      "colors": 10
+    },
+    {
+      "file": "prototype_C.html",
+      "style": "Data-Dense Dashboard",
+      "fonts": "Fira Code + Fira Sans",
+      "colors": 10
+    }
+  ]
+}

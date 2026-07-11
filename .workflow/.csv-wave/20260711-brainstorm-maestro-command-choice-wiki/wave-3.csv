@@ -1,0 +1,34 @@
+"id","title","description","role","topic","guidance_spec","deps","context_from","wave","status","findings","output_file","error"
+"10","Cross-Role Review","You are the cross-role reviewer for the Maestro command-choice wiki brainstorm.
+
+INPUTS — read only, do not modify:
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/guidance-specification.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/product-manager/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/product-owner/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/subject-matter-expert/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/data-architect/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/system-architect/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/ux-expert/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/ui-designer/analysis.md
+- C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/test-strategist/analysis.md
+
+All eight Wave 2 roles completed; there is no missing-role gap note.
+
+Compare section 2 Decision Digests across role indexes. Identify conflicts, gaps, and synergies. For every finding include patch_targets with target_file, target_heading matching the target file verbatim, edit_type from the closed vocabulary annotate_after_heading / annotate_and_strikeout / append_to_section, and edit_content. Do not invent headings. Do not modify or create files.
+
+Return the full structured markdown report inside the report_agent_job_result `error` string because the `findings` field is limited to 500 characters. The report format is:
+## Conflicts (need user decision)
+### C-001: summary
+patch_targets: ...
+## Gaps
+### G-001: summary
+patch_targets: ...
+## Synergy Opportunities
+### S-001: summary
+patch_targets: ...
+## Summary
+conflicts_count / gaps_count / synergies_count / review_confidence
+
+Use `findings` only for a short count summary. Set result_status=completed. An `error` field carrying the report is transport, not a failure. If zero findings, report all counts as zero and explain briefly. Never fabricate findings.
+
+TERMINATION CONTRACT: call report_agent_job_result exactly once. On success use id=10 and result_status=completed. On missing inputs use blocked. On unrecoverable read or parsing failure use failed. Never write files, edit CSV, spawn recursively, or exit silently.","cross-role-reviewer","Maestro command choice wiki product shape and trustworthy data pipeline","C:/ProjectDev/project/myproject/maestro-wiki/.workflow/.csv-wave/20260711-brainstorm-maestro-command-choice-wiki/guidance-specification.md","2;3;4;5;6;7;8;9","2;3;4;5;6;7;8;9","3","pending","","",""
