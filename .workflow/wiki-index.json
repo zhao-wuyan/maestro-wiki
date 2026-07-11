@@ -1,0 +1,508 @@
+{
+  "version": 2,
+  "generatedAt": 1783763537362,
+  "entries": [
+    {
+      "id": "knowhow-dcs-20260711-community-package-import-policy",
+      "type": "knowhow",
+      "title": "Community Package Import Policy",
+      "summary": "Validate untrusted packages with versioned limits for compressed and uncompressed bytes, expansion ratio, file count, nesting, graph depth, resource budgets, URL schemes, external resources, normalized paths, and licenses. Rejections use st",
+      "tags": [
+        "community-package",
+        "quarantine",
+        "security",
+        "validation"
+      ],
+      "status": "draft",
+      "created": "2026-07-11T09:46:03.808Z",
+      "updated": "2026-07-11T09:46:03.808Z",
+      "scope": null,
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "knowhow/DCS-20260711-community-package-import-policy.md"
+      }
+    },
+    {
+      "id": "knowhow-dcs-20260711-community-typed-graph-reuse",
+      "type": "knowhow",
+      "title": "Community Typed Graph Reuse",
+      "summary": "After quarantine validation, community scenarios may reuse the built-in typed ScenarioGraph and TerminalPolicy interfaces while retaining separate namespace, authority tier, provenance presentation, and immutable lineage.",
+      "tags": [
+        "community",
+        "scenario-graph",
+        "authority",
+        "lineage"
+      ],
+      "status": "draft",
+      "created": "2026-07-11T09:46:06.675Z",
+      "updated": "2026-07-11T09:46:06.675Z",
+      "scope": null,
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "knowhow/DCS-20260711-community-typed-graph-reuse.md"
+      }
+    },
+    {
+      "id": "knowhow-dcs-20260711-diagnosis-benchmark-governance",
+      "type": "knowhow",
+      "title": "Diagnosis Benchmark Governance",
+      "summary": "Assign named Product and SME owners, require independent dual annotation and documented adjudication, protect versioned holdout partitions, and calibrate confidence bands against held-out cases.",
+      "tags": [
+        "diagnosis",
+        "benchmark",
+        "holdout",
+        "calibration"
+      ],
+      "status": "draft",
+      "created": "2026-07-11T09:46:00.958Z",
+      "updated": "2026-07-11T09:46:00.958Z",
+      "scope": null,
+      "category": "test",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "knowhow/DCS-20260711-diagnosis-benchmark-governance.md"
+      }
+    },
+    {
+      "id": "knowhow-dcs-20260711-maestro-wiki-decisiontrace",
+      "type": "knowhow",
+      "title": "Maestro Wiki DecisionTrace",
+      "summary": "Use one versioned DecisionTrace for diagnosis explanation, comparison, scenario focus, evidence inspection, Back-state restoration, and test replay. It records profile values and unknowns, candidates, exclusions, score contributions, tie re",
+      "tags": [
+        "decisiontrace",
+        "diagnosis",
+        "replay",
+        "evidence"
+      ],
+      "status": "draft",
+      "created": "2026-07-11T09:45:58.121Z",
+      "updated": "2026-07-11T09:45:58.121Z",
+      "scope": null,
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "knowhow/DCS-20260711-maestro-wiki-decisiontrace.md"
+      }
+    },
+    {
+      "id": "project-project",
+      "type": "project",
+      "title": "Project: maestro-wiki",
+      "summary": "## What This Is",
+      "tags": [],
+      "status": "active",
+      "created": "2026-07-11T06:31:27.837Z",
+      "updated": "2026-07-11T06:31:27.838Z",
+      "scope": null,
+      "category": null,
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "project.md"
+      }
+    },
+    {
+      "id": "spec:project:architecture-constraints",
+      "type": "spec",
+      "title": "Architecture Constraints",
+      "summary": "# Architecture Constraints",
+      "tags": [
+        "architecture",
+        "module",
+        "layer",
+        "boundary",
+        "dependency",
+        "structure"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T09:45:55.414Z",
+      "scope": "project",
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/architecture-constraints.md"
+      }
+    },
+    {
+      "id": "spec:project:architecture-constraints-001",
+      "type": "spec",
+      "title": "Maestro Wiki: Product Boundary",
+      "summary": "Independent wiki product boundary",
+      "tags": [
+        "maestro-wiki",
+        "product-boundary",
+        "docs-site"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T09:45:55.414Z",
+      "scope": "project",
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:architecture-constraints",
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/architecture-constraints.md"
+      }
+    },
+    {
+      "id": "spec:project:architecture-constraints-002",
+      "type": "spec",
+      "title": "Maestro Wiki: Trusted Read Loop",
+      "summary": "End-to-end trusted read contract",
+      "tags": [
+        "snapshot",
+        "diagnosis",
+        "last-known-good",
+        "trust"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T09:45:55.414Z",
+      "scope": "project",
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:architecture-constraints",
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/architecture-constraints.md"
+      }
+    },
+    {
+      "id": "spec:project:architecture-constraints-003",
+      "type": "spec",
+      "title": "Maestro Wiki: Orthogonal Trust Dimensions",
+      "summary": "Three-dimensional trust-state contract",
+      "tags": [
+        "provenance",
+        "authority",
+        "release-severity",
+        "trust"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T09:45:55.414Z",
+      "scope": "project",
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:architecture-constraints",
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/architecture-constraints.md"
+      }
+    },
+    {
+      "id": "spec:project:architecture-constraints-004",
+      "type": "spec",
+      "title": "Maestro Wiki: CLI Variant Axis",
+      "summary": "Shared executable variant contract",
+      "tags": [
+        "cli-variant",
+        "catalog",
+        "diagnosis",
+        "compatibility"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T09:45:55.414Z",
+      "scope": "project",
+      "category": "arch",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:architecture-constraints",
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/architecture-constraints.md"
+      }
+    },
+    {
+      "id": "spec:project:coding-conventions",
+      "type": "spec",
+      "title": "Coding Conventions",
+      "summary": "# Coding Conventions",
+      "tags": [
+        "style",
+        "naming",
+        "import",
+        "pattern",
+        "convention",
+        "formatting"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.150Z",
+      "updated": "2026-07-11T06:31:37.150Z",
+      "scope": "project",
+      "category": "coding",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/coding-conventions.md"
+      }
+    },
+    {
+      "id": "spec:project:debug-notes",
+      "type": "spec",
+      "title": "Debug Notes",
+      "summary": "# Debug Notes",
+      "tags": [
+        "debug",
+        "issue",
+        "workaround",
+        "root-cause",
+        "gotcha"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.152Z",
+      "updated": "2026-07-11T06:31:37.152Z",
+      "scope": "project",
+      "category": "debug",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/debug-notes.md"
+      }
+    },
+    {
+      "id": "spec:project:learnings",
+      "type": "spec",
+      "title": "Learnings",
+      "summary": "# Learnings",
+      "tags": [
+        "bug",
+        "lesson",
+        "gotcha",
+        "learning"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.151Z",
+      "updated": "2026-07-11T06:31:37.151Z",
+      "scope": "project",
+      "category": "learning",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/learnings.md"
+      }
+    },
+    {
+      "id": "spec:project:quality-rules",
+      "type": "spec",
+      "title": "Quality Rules",
+      "summary": "# Quality Rules",
+      "tags": [
+        "quality",
+        "lint",
+        "rule",
+        "enforcement"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.152Z",
+      "updated": "2026-07-11T06:31:37.152Z",
+      "scope": "project",
+      "category": "review",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/quality-rules.md"
+      }
+    },
+    {
+      "id": "spec:project:review-standards",
+      "type": "spec",
+      "title": "Review Standards",
+      "summary": "# Review Standards",
+      "tags": [
+        "review",
+        "checklist",
+        "gate",
+        "approval",
+        "standard"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.153Z",
+      "updated": "2026-07-11T06:31:37.153Z",
+      "scope": "project",
+      "category": "review",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/review-standards.md"
+      }
+    },
+    {
+      "id": "spec:project:test-conventions",
+      "type": "spec",
+      "title": "Test Conventions",
+      "summary": "# Test Conventions",
+      "tags": [
+        "test",
+        "coverage",
+        "mock",
+        "fixture",
+        "assertion",
+        "framework"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.153Z",
+      "updated": "2026-07-11T06:31:37.153Z",
+      "scope": "project",
+      "category": "test",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/test-conventions.md"
+      }
+    },
+    {
+      "id": "spec:project:ui-conventions",
+      "type": "spec",
+      "title": "UI Conventions",
+      "summary": "# UI Conventions",
+      "tags": [
+        "ui",
+        "design",
+        "color",
+        "typography",
+        "layout",
+        "animation",
+        "component"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.153Z",
+      "updated": "2026-07-11T07:42:47.182Z",
+      "scope": "project",
+      "category": "ui",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": null,
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/ui-conventions.md"
+      }
+    },
+    {
+      "id": "spec:project:ui-conventions-001",
+      "type": "spec",
+      "title": "Product Context: maestro-wiki. Register: product. Users: novices choosing an initial command and frequent users searching or comparing command paths. Brand personality: clear, trustworthy, restrained. Design principles: start with the decision, bound complexity by scenario, show confidence through evidence, support two speeds, keep the tool quieter than the work. Anti-references: marketing landing pages, traditional documentation navigation, unrestricted node canvases, decorative card walls, and unexplained recommendations. Accessibility baseline: WCAG 2.2 AA, keyboard access, non-color state encoding, reduced motion, and robust Chinese/English text layout.",
+      "summary": "Product Context: maestro-wiki. Register: product. Users: novices choosing an initial command and frequent users searching or comparing command paths. Brand personality: clear, trustworthy, restrained. Design principles: start with the decis",
+      "tags": [
+        "product",
+        "brand",
+        "register",
+        "users",
+        "anti-references"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.153Z",
+      "updated": "2026-07-11T07:42:47.182Z",
+      "scope": "project",
+      "category": "ui",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:ui-conventions",
+      "related": [],
+      "source": {
+        "kind": "file",
+        "path": "specs/ui-conventions.md"
+      }
+    },
+    {
+      "id": "spec:project:ui-conventions-002",
+      "type": "spec",
+      "title": "Design System: Maestro Wiki",
+      "summary": "### Design System: Maestro Wiki Flat Functional - teal navigation and trust states, orange decisive actions, Inter UI typography",
+      "tags": [
+        "design",
+        "colors",
+        "typography",
+        "flat-functional"
+      ],
+      "status": "active",
+      "created": "2026-07-11T06:31:37.153Z",
+      "updated": "2026-07-11T07:42:47.182Z",
+      "scope": "project",
+      "category": "ui",
+      "specCategory": null,
+      "createdBy": null,
+      "sourceRef": null,
+      "parent": "spec:project:ui-conventions",
+      "related": [
+        "knowhow-impeccable-design"
+      ],
+      "source": {
+        "kind": "file",
+        "path": "specs/ui-conventions.md"
+      }
+    }
+  ]
+}
